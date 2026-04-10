@@ -66,3 +66,10 @@
 ## 备注
 
 - 项目中部分脚本类名出现乱码（如 `button开始.cs` 的类名），通常与历史文件编码有关；Unity 只要编译通过仍可运行，但后续建议统一 UTF-8 编码并重命名以提升可维护性。
+
+## 运行发布版（Windows）
+
+已上传一份可运行的打包版本到 `ReleasePackage/Windows/`。
+
+- 启动文件：`ReleasePackage/Windows/2.exe`
+- 保持 `2_Data/`、`MonoBleedingEdge/` 与 `2.exe` 同级，不要拆开。
