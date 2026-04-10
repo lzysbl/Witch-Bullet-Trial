@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &9103983326524720918
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2153711691171980836, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_Color.b
+      value: 0.027839031
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980836, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_Color.g
+      value: 0.027839031
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980836, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_Color.r
+      value: 0.8679245
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980836, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_SortingLayer
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980836, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1077676453
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980837, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980837, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12.364591
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980837, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.5033476
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980837, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980837, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980837, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980837, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980837, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980837, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980837, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980837, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980838, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_Name
+      value: "\u5B50\u5F394 Variant"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980838, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980839, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: Speed
+      value: -7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153711691171980839, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
+      propertyPath: baozha
+      value: 
+      objectReference: {fileID: 1782404494614938646, guid: f944f8709ca48b143b876642daaaaa64, type: 3}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ed864f1edba7be042b5f84ec8e98d71e, type: 3}
